@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Carter+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Carter+One&display=swap');
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #161414dc;
+    color: whitesmoke;
+}
+
+.cabecalho{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 20px;
+font-family: "Bebas Neue", sans-serif;
+}
+
+.cabecalho h1{
+    color: #e44848ce;
+}
+
+.cabecalho input{
+    padding: 8px;
+    width: 250px;
+    border-radius: 90px;
+    border: none;
+}
+
+/* FILMES */
+
+.grid-filmes{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+    padding: 20px;
+
+}
+
+.filme{
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.filme:hover{
+    cursor: pointer;
+    transform: scale(1.05); /* Ele aumenta a escala do elemento qunado passa o mouse por cima*/
+}
+
+.filme img{
+    width: 100%;
+    border-radius: 7px;
+}
+
+.info{
+    font-weight: normal;
+    font-family: 'Bebas Neue', sans-serif;
+    background: linear-gradient(transparent, #a52e2e);
+    width: 100%;
+    padding: 10px ;
+    border-radius: 0 0 7px 3px;
+}
+
+.info h3{
+    font-size: 14px;
+    margin: 0;
+}
+
+.info span {
+    font-size: 12px;
+    color: #d2d3c8dc;
+}
